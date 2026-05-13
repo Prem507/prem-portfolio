@@ -36,7 +36,6 @@
       overflow-x: hidden;
     }
 
-    /* Grid background */
     body::before {
       content: '';
       position: fixed;
@@ -49,7 +48,6 @@
       z-index: 0;
     }
 
-    /* NAV */
     nav {
       position: fixed;
       top: 0; left: 0; right: 0;
@@ -82,7 +80,6 @@
     }
     .nav-links a:hover { color: var(--accent2); }
 
-    /* HERO */
     .hero {
       position: relative;
       min-height: 100vh;
@@ -185,7 +182,6 @@
       background: linear-gradient(to bottom, var(--muted), transparent);
     }
 
-    /* SECTIONS */
     section {
       position: relative;
       z-index: 1;
@@ -211,7 +207,6 @@
       line-height: 1.1;
     }
 
-    /* ABOUT */
     .about-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -256,7 +251,6 @@
       text-transform: uppercase;
     }
 
-    /* SKILLS */
     .skills-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -301,7 +295,6 @@
     .tag-pink { background: rgba(244,114,182,0.1); color: #f9a8d4; border: 1px solid rgba(244,114,182,0.2); }
     .tag-gray { background: rgba(139,139,167,0.1); color: var(--muted); border: 1px solid rgba(139,139,167,0.2); }
 
-    /* PROJECTS */
     .projects-grid {
       display: grid;
       gap: 1.5rem;
@@ -347,6 +340,26 @@
       margin-bottom: 1.25rem;
     }
 
+    .project-bullets {
+      list-style: none;
+      margin-bottom: 1.25rem;
+    }
+
+    .project-bullets li {
+      color: var(--muted);
+      font-size: 0.9rem;
+      line-height: 1.7;
+      padding-left: 1rem;
+      position: relative;
+    }
+
+    .project-bullets li::before {
+      content: '–';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+    }
+
     .project-outcome {
       display: flex;
       align-items: flex-start;
@@ -368,7 +381,6 @@
 
     .project-card:hover .project-arrow { color: var(--accent2); }
 
-    /* EXPERIENCE / CERTIFICATIONS */
     .timeline { position: relative; padding-left: 1.5rem; }
 
     .timeline::before {
@@ -416,7 +428,6 @@
       color: var(--muted);
     }
 
-    /* CONTACT */
     .contact-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -477,7 +488,6 @@
     .contact-link-label { font-family: var(--mono); font-size: 0.7rem; color: var(--muted); letter-spacing: 0.08em; }
     .contact-link-val { font-size: 0.88rem; }
 
-    /* FOOTER */
     footer {
       position: relative;
       z-index: 1;
@@ -490,7 +500,6 @@
       letter-spacing: 0.08em;
     }
 
-    /* DECORATIVE BLOB */
     .blob {
       position: fixed;
       border-radius: 50%;
@@ -510,7 +519,6 @@
       background: var(--pink);
     }
 
-    /* ANIMATIONS */
     @keyframes fadeUp {
       from { opacity: 0; transform: translateY(24px); }
       to { opacity: 1; transform: translateY(0); }
@@ -523,7 +531,6 @@
     .hero > *:nth-child(3) { animation-delay: 0.2s; }
     .hero > *:nth-child(4) { animation-delay: 0.3s; }
 
-    /* RESPONSIVE */
     @media (max-width: 768px) {
       nav { padding: 1rem 1.5rem; }
       .nav-links { display: none; }
@@ -565,7 +572,7 @@
   </p>
   <div class="hero-cta">
     <a href="#projects" class="btn btn-primary">View Projects →</a>
-    <a href="mailto:skpremchandh07@gmail.com" class="btn btn-ghost">Get in Touch</a>
+    <a href="mailto:skpremchandh507@gmail.com" class="btn btn-ghost">Get in Touch</a>
   </div>
   <div class="hero-scroll">SCROLL</div>
 </section>
@@ -580,10 +587,10 @@
         I'm a <strong>final-year Computer Science student</strong> at Siddartha Institute of Science and Technology (JNTU-A), graduating in 2026 with a strong foundation in Python, Generative AI, and Machine Learning.
       </p>
       <p>
-        My focus is on building <strong>LLM-powered applications</strong> — from document chatbots to vision-based safety systems. I enjoy the space where AI meets real-world utility.
+        My focus is on building <strong>LLM-powered applications</strong> — from document chatbots to text summarization and customer support automation. I enjoy the space where AI meets real-world utility.
       </p>
       <p>
-        I've completed internships in <strong>Python programming, SQL analytics, and web development</strong>, and hold certifications from NPTEL, UC Davis, and multiple tech platforms.
+        I've completed internships in <strong>AI&ML, Python programming, and SQL analytics</strong>, and hold certifications from NPTEL, UC Davis, and multiple tech platforms.
       </p>
     </div>
     <div class="about-stats">
@@ -592,7 +599,7 @@
         <div class="stat-label">AI Projects built</div>
       </div>
       <div class="stat-card">
-        <div class="stat-num">5+</div>
+        <div class="stat-num">6+</div>
         <div class="stat-label">Certifications</div>
       </div>
       <div class="stat-card">
@@ -644,9 +651,8 @@
       <div class="skill-tags">
         <span class="tag tag-purple">FAISS</span>
         <span class="tag tag-purple">Chroma</span>
-        <span class="tag tag-purple">YOLOv5</span>
-        <span class="tag tag-purple">OpenCV</span>
-        <span class="tag tag-purple">NLP Basics</span>
+        <span class="tag tag-purple">NLP</span>
+        <span class="tag tag-purple">Supervised & Unsupervised ML</span>
       </div>
     </div>
     <div class="skill-group">
@@ -656,7 +662,6 @@
         <span class="tag tag-gray">GitHub</span>
         <span class="tag tag-gray">Jupyter</span>
         <span class="tag tag-gray">Google Colab</span>
-        <span class="tag tag-gray">AWS (Basic)</span>
       </div>
     </div>
   </div>
@@ -668,33 +673,18 @@
   <h2>Things I've built</h2>
   <div class="projects-grid">
 
+    <!-- PROJECT 01 -->
     <div class="project-card">
       <div>
         <div class="project-num">PROJECT_01</div>
-        <div class="project-title">AI Helmet Detection & Alert System</div>
-        <p class="project-desc">
-          Final-year project. Real-time safety violation detection in video streams using YOLOv5 + OpenCV. Deployed on cloud with a Streamlit dashboard for live monitoring and alert generation.
-        </p>
-        <div class="project-outcome">Successfully detected helmet violations with automated monitoring</div>
-        <div class="skill-tags">
-          <span class="tag tag-green">Python</span>
-          <span class="tag tag-green">YOLOv5</span>
-          <span class="tag tag-green">OpenCV</span>
-          <span class="tag tag-green">Streamlit</span>
-          <span class="tag tag-green">Cloud</span>
-        </div>
-      </div>
-      <div class="project-arrow">↗</div>
-    </div>
-
-    <div class="project-card">
-      <div>
-        <div class="project-num">PROJECT_02</div>
         <div class="project-title">PDF Question Answering System (RAG)</div>
-        <p class="project-desc">
-          Built a document Q&A system using Retrieval-Augmented Generation. Users upload PDFs; the system retrieves relevant chunks via embeddings and generates accurate, context-aware answers.
-        </p>
-        <div class="project-outcome">Improved information retrieval efficiency with context-aware responses</div>
+        <ul class="project-bullets">
+          <li>Built a system to answer user queries from uploaded PDF documents.</li>
+          <li>Implemented Retrieval-Augmented Generation (RAG) to fetch relevant context before generating answers.</li>
+          <li>Used embeddings to store and retrieve document chunks efficiently.</li>
+          <li>Created a user-friendly chatbot interface that simulates human-like responses.</li>
+        </ul>
+        <div class="project-outcome">Enabled accurate, context-aware responses — improved information retrieval efficiency</div>
         <div class="skill-tags">
           <span class="tag tag-purple">LangChain</span>
           <span class="tag tag-purple">FAISS</span>
@@ -706,14 +696,17 @@
       <div class="project-arrow">↗</div>
     </div>
 
+    <!-- PROJECT 02 -->
     <div class="project-card">
       <div>
-        <div class="project-num">PROJECT_03</div>
+        <div class="project-num">PROJECT_02</div>
         <div class="project-title">Resume Chatbot using OpenAI API</div>
-        <p class="project-desc">
-          Interactive chatbot that answers questions about resume content. Uses NLP to parse and structure resume data, then leverages LLM for generating personalized, conversational responses.
-        </p>
-        <div class="project-outcome">Demonstrated practical LLM application in personal data interaction</div>
+        <ul class="project-bullets">
+          <li>Built an interactive chatbot that answers questions based on resume content.</li>
+          <li>Used NLP techniques to process and structure resume data.</li>
+          <li>Integrated LLM for generating personalized, conversational responses.</li>
+        </ul>
+        <div class="project-outcome">Demonstrated practical application of LLMs in personal data interaction</div>
         <div class="skill-tags">
           <span class="tag tag-pink">OpenAI API</span>
           <span class="tag tag-pink">NLP</span>
@@ -723,18 +716,42 @@
       <div class="project-arrow">↗</div>
     </div>
 
+    <!-- PROJECT 03 -->
+    <div class="project-card">
+      <div>
+        <div class="project-num">PROJECT_03</div>
+        <div class="project-title">Text Summarization App (Prompt-Based)</div>
+        <ul class="project-bullets">
+          <li>Developed an application to summarize long text into concise, readable outputs.</li>
+          <li>Utilized prompt engineering to control summary length and tone dynamically.</li>
+          <li>Designed a simple, intuitive UI for user interaction via Streamlit.</li>
+        </ul>
+        <div class="project-outcome">Improved readability and reduced information overload for end users</div>
+        <div class="skill-tags">
+          <span class="tag tag-green">Python</span>
+          <span class="tag tag-green">OpenAI API</span>
+          <span class="tag tag-green">Streamlit</span>
+          <span class="tag tag-green">Prompt Engineering</span>
+        </div>
+      </div>
+      <div class="project-arrow">↗</div>
+    </div>
+
+    <!-- PROJECT 04 -->
     <div class="project-card">
       <div>
         <div class="project-num">PROJECT_04</div>
-        <div class="project-title">Text Summarization App (Prompt-Based)</div>
-        <p class="project-desc">
-          Prompt-engineered application to condense long-form text into concise summaries. Control over summary length, tone, and style through carefully designed prompts. Simple Streamlit UI.
-        </p>
-        <div class="project-outcome">Reduced information overload with controllable, readable summaries</div>
+        <div class="project-title">AI Customer Support Chatbot</div>
+        <ul class="project-bullets">
+          <li>Built a chatbot to handle predefined customer queries using NLP concepts.</li>
+          <li>Implemented intent recognition and automated response generation.</li>
+          <li>Enhanced responses using LLM-based prompts for more natural interactions.</li>
+        </ul>
+        <div class="project-outcome">Reduced manual response effort by automating common customer queries</div>
         <div class="skill-tags">
-          <span class="tag tag-green">Prompt Engineering</span>
-          <span class="tag tag-green">OpenAI API</span>
-          <span class="tag tag-green">Streamlit</span>
+          <span class="tag tag-gray">Python</span>
+          <span class="tag tag-gray">NLP Libraries</span>
+          <span class="tag tag-gray">OpenAI API</span>
         </div>
       </div>
       <div class="project-arrow">↗</div>
@@ -743,22 +760,28 @@
   </div>
 </section>
 
-<!-- CERTIFICATIONS -->
+<!-- CERTIFICATIONS & INTERNSHIPS -->
 <section id="certs">
-  <div class="section-label">04 — Experience & Certifications</div>
-  <h2>Learning &<br/>doing</h2>
+  <div class="section-label">04 — Experience & Certs</div>
+  <h2>Where I've learned</h2>
   <div class="timeline">
 
     <div class="timeline-item">
-      <div class="timeline-date">AUG – OCT 2025</div>
-      <div class="timeline-title">Web Development Internship</div>
-      <div class="timeline-sub">EduNoVerse Tech Solutions · 120 hours</div>
+      <div class="timeline-date">FEB 2026 – MAR 2026</div>
+      <div class="timeline-title">AI & ML Internship</div>
+      <div class="timeline-sub">Edunoverse Tech Solutions</div>
     </div>
 
     <div class="timeline-item">
-      <div class="timeline-date">AUG – NOV 2025</div>
+      <div class="timeline-date">AUG 2025 – NOV 2025</div>
       <div class="timeline-title">SQL Master Class for Data Analytics</div>
-      <div class="timeline-sub">CodeGenius Innovations · Internship</div>
+      <div class="timeline-sub">CodeGenius Innovations — Internship</div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">AUG 2025</div>
+      <div class="timeline-title">Deep Learning — Skill Advanced Course</div>
+      <div class="timeline-sub">Orin Grid — Certification</div>
     </div>
 
     <div class="timeline-item">
@@ -770,19 +793,13 @@
     <div class="timeline-item">
       <div class="timeline-date">MAY 2024</div>
       <div class="timeline-title">Animation with JavaScript and jQuery</div>
-      <div class="timeline-sub">UC Davis (Coursera) · Certification</div>
+      <div class="timeline-sub">UC Davis — Certification</div>
     </div>
 
     <div class="timeline-item">
-      <div class="timeline-date">JAN – APR 2024</div>
-      <div class="timeline-title">Introduction to Industry 4.0 & IIoT</div>
-      <div class="timeline-sub">NPTEL · Certification</div>
-    </div>
-
-    <div class="timeline-item">
-      <div class="timeline-date">JAN 2024</div>
-      <div class="timeline-title">Web Design — HTML, CSS & JavaScript</div>
-      <div class="timeline-sub">Assistive Infotech Pvt. Ltd. · 3-week Internship</div>
+      <div class="timeline-date">JAN 2024 – APR 2024</div>
+      <div class="timeline-title">Introduction to Industry 4.0 & Industrial IoT</div>
+      <div class="timeline-sub">NPTEL — Certification</div>
     </div>
 
   </div>
@@ -791,54 +808,50 @@
 <!-- CONTACT -->
 <section id="contact">
   <div class="section-label">05 — Contact</div>
-  <h2>Let's build<br/>together</h2>
+  <h2>Let's connect</h2>
   <div class="contact-grid">
     <div class="contact-text">
       <h3>Open to opportunities</h3>
       <p>
-        I'm actively looking for entry-level Gen AI / AI Engineer roles. If you're building something with LLMs, RAG, or intelligent automation — I'd love to hear from you.
+        I'm actively looking for Generative AI roles across India. Whether it's a full-time position, internship, or freelance project — feel free to reach out.
       </p>
-      <a href="mailto:skpremchandh07@gmail.com" class="btn btn-primary" style="display:inline-flex;">Send me a message →</a>
+      <a href="mailto:skpremchandh507@gmail.com" class="btn btn-primary">Send an Email →</a>
     </div>
     <div class="contact-links">
-      <a href="mailto:skpremchandh07@gmail.com" class="contact-link">
-        <div class="contact-icon">✉</div>
-        <div class="contact-link-text">
-          <div class="contact-link-label">EMAIL</div>
-          <div class="contact-link-val">skpremchandh07@gmail.com</div>
-        </div>
-        <span style="color:var(--muted); font-size:0.8rem;">↗</span>
-      </a>
-      <a href="tel:9025128357" class="contact-link">
-        <div class="contact-icon">📞</div>
-        <div class="contact-link-text">
-          <div class="contact-link-label">PHONE</div>
-          <div class="contact-link-val">+91 9025128357</div>
-        </div>
-        <span style="color:var(--muted); font-size:0.8rem;">↗</span>
-      </a>
       <a href="https://www.linkedin.com/in/premchandh-sk07" target="_blank" class="contact-link">
         <div class="contact-icon">in</div>
         <div class="contact-link-text">
           <div class="contact-link-label">LINKEDIN</div>
-          <div class="contact-link-val">sk-premchandh</div>
+          <div class="contact-link-val">premchandh-sk07</div>
         </div>
-        <span style="color:var(--muted); font-size:0.8rem;">↗</span>
       </a>
-      <div class="contact-link" style="cursor:default;">
-        <div class="contact-icon">📍</div>
+      <a href="https://github.com/Prem507" target="_blank" class="contact-link">
+        <div class="contact-icon">gh</div>
         <div class="contact-link-text">
-          <div class="contact-link-label">LOCATION</div>
-          <div class="contact-link-val">Bengaluru · Open to Relocate</div>
+          <div class="contact-link-label">GITHUB</div>
+          <div class="contact-link-val">Prem507</div>
         </div>
-      </div>
+      </a>
+      <a href="https://premchandh.netlify.app" target="_blank" class="contact-link">
+        <div class="contact-icon">↗</div>
+        <div class="contact-link-text">
+          <div class="contact-link-label">PORTFOLIO</div>
+          <div class="contact-link-val">premchandh.netlify.app</div>
+        </div>
+      </a>
+      <a href="tel:9025128357" class="contact-link">
+        <div class="contact-icon">☎</div>
+        <div class="contact-link-text">
+          <div class="contact-link-label">PHONE</div>
+          <div class="contact-link-val">9025128357</div>
+        </div>
+      </a>
     </div>
   </div>
 </section>
 
-<!-- FOOTER -->
 <footer>
-  <p>© 2025 SK Prem Chandh · Built with HTML/CSS · Deployed on Vercel</p>
+  <p>© 2026 SK Prem Chandh · Built with passion for AI · Bengaluru, India</p>
 </footer>
 
 </body>
